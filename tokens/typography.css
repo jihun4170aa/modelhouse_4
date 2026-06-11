@@ -1,0 +1,45 @@
+/* ============================================================
+   TYPOGRAPHY — Samda Housing
+   Single family (Noto Sans KR) carries everything. Hierarchy is built
+   with weight + size, not multiple families. Headings lean 700/900,
+   body 400, labels 500–600. Latin words (UNIT PLAN, 49 TYPE) appear
+   uppercase with light letter-spacing as accent display type.
+   ============================================================ */
+
+:root {
+  /* ---- Family ---- */
+  --font-base: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+
+  /* ---- Weights ---- */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 900;
+
+  /* ---- Type scale ---- */
+  --text-hero: 72px;       /* main visual H1 */
+  --text-display: 56px;    /* immersive section title */
+  --text-h1: 48px;         /* section H2 (UNIT PLAN) */
+  --text-h2: 42px;         /* page header title */
+  --text-h3: 32px;         /* card / unit title */
+  --text-h4: 24px;         /* sub-card title */
+  --text-title: 20px;      /* info-card title */
+  --text-lead: 18px;       /* lead paragraph */
+  --text-body: 16px;       /* body copy */
+  --text-small: 15px;      /* dense list / nav */
+  --text-caption: 14px;    /* captions, footnotes */
+  --text-micro: 12px;      /* quick-menu labels, source notes */
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.2;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+
+  /* ---- Letter spacing ---- */
+  --tracking-display: 3px;   /* hero headline */
+  --tracking-label: 2px;     /* eyebrow / kicker */
+  --tracking-tight: 1px;
+}

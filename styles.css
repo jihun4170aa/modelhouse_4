@@ -1,0 +1,9 @@
+/* ============================================================
+   Samda Housing Design System — global entry point.
+   Consuming projects link THIS file only. Keep it as @imports.
+   ============================================================ */
+
+@import url('./tokens/fonts.css');
+@import url('./tokens/colors.css');
+@import url('./tokens/typography.css');
+@import url('./tokens/spacing.css');

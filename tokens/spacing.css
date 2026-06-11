@@ -1,0 +1,56 @@
+/* ============================================================
+   SPACING, RADII, SHADOWS, MOTION — Samda Housing
+   Generous, airy spacing. Cards are soft-cornered with low-contrast
+   ambient shadows that deepen on hover-lift. Motion is calm: 0.3–0.4s
+   ease transitions, gentle upward lift, never bouncy.
+   ============================================================ */
+
+:root {
+  /* ---- Spacing scale ---- */
+  --space-1: 8px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 25px;
+  --space-6: 30px;
+  --space-8: 40px;
+  --space-10: 50px;
+  --space-12: 60px;
+  --space-16: 80px;
+  --space-20: 100px;
+
+  /* Layout rhythm */
+  --gutter-page: 80px;        /* desktop section side padding */
+  --gutter-page-mobile: 20px; /* mobile section side padding */
+  --maxw-wide: 1900px;        /* header / full-bleed band */
+  --maxw-content: 1600px;     /* standard content column */
+  --maxw-narrow: 1200px;      /* slider / centered prose */
+
+  /* ---- Corner radii ---- */
+  --radius-sm: 8px;     /* buttons, small chips */
+  --radius-md: 12px;    /* icon chips */
+  --radius-lg: 15px;    /* info / feature cards */
+  --radius-xl: 20px;    /* hero cards, images, map */
+  --radius-pill: 30px;  /* badges, "coming soon" capsules */
+  --radius-round: 50%;  /* circular icons, floating button */
+
+  /* ---- Shadows ---- */
+  --shadow-xs: 0 2px 10px rgba(0,0,0,0.1);     /* header bar */
+  --shadow-card: 0 5px 20px rgba(0,0,0,0.08);  /* resting card */
+  --shadow-soft: 0 10px 40px rgba(0,0,0,0.1);  /* hero card / image */
+  --shadow-elevated: 0 10px 30px rgba(0,0,0,0.15); /* card hover */
+  --shadow-float: 0 20px 60px rgba(0,0,0,0.2); /* big card hover */
+  --shadow-brand: 0 5px 20px rgba(107, 78, 80, 0.4); /* primary button / FAB */
+  --shadow-menu: 0 5px 30px rgba(0,0,0,0.15);  /* dropdown / mega menu */
+
+  /* ---- Motion ---- */
+  --ease-standard: ease; /* @kind other */
+  --ease-emphasized: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --duration-fast: 0.3s; /* @kind other */
+  --duration-slow: 0.4s; /* @kind other */
+
+  /* Signature hover lifts */
+  --lift-sm: translateY(-5px); /* @kind other */
+  --lift-md: translateY(-10px); /* @kind other */
+  --lift-lg: translateY(-15px); /* @kind other */
+}

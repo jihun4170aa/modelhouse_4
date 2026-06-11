@@ -1,0 +1,58 @@
+/* ============================================================
+   COLORS — Samdo Housing (제주특별자치도개발공사 토지임대부 분양주택)
+   "Premium Navy & Champagne Gold" — authoritative deep navy primary
+   with a single champagne-gold accent over warm neutral paper.
+   ============================================================ */
+
+:root {
+  /* ---- Brand primary (Premium Navy) ---- */
+  --color-primary: #002B5C;        /* Premium Navy — main brand */
+  --color-primary-hover: #001A3A;  /* Deep Navy — hover / active */
+  --color-primary-deep: #000D21;   /* Deep Dark Navy — footer / emphasis */
+  --color-primary-light: #EAEEF4;  /* soft navy tint for fills / badge bg */
+
+  /* ---- Champagne gold accent (the single accent) ---- */
+  --color-accent-stone: #B8934D;   /* Champagne Gold — primary accent */
+  --color-accent-sand: #D8BD8A;    /* Gold Soft — hairlines / glow */
+  --color-accent-pebble: #C7CFD9;  /* light navy-gray — inactive dots / weak fills */
+
+  /* ---- Neutrals ---- */
+  --color-ink: #1a1a1a;            /* near-black headings */
+  --color-text: #4a4a4a;           /* body copy */
+  --color-muted: #707070;          /* secondary text */
+  --color-line: #e0e0e0;           /* hairline borders */
+  --color-line-soft: #eeeeee;      /* faint dividers */
+  --color-surface: #ffffff;        /* card / page surface */
+  --color-surface-alt: #F4F2EE;    /* warm off-white section */
+  --color-surface-cool: #FDFDFD;   /* off-white section */
+
+  /* ---- Functional aliases ---- */
+  --text-heading: var(--color-primary);
+  --text-body: var(--color-text);
+  --text-subtle: var(--color-muted);
+  --text-brand: var(--color-primary);
+  --text-accent: var(--color-accent-stone);
+  --text-on-primary: #ffffff;
+
+  --surface-page: var(--color-surface);
+  --surface-card: var(--color-surface);
+  --surface-section: var(--color-surface-alt);
+  --surface-tint: var(--color-primary-light);
+
+  --border-card: var(--color-line-soft);
+  --border-divider: var(--color-line);
+  --border-brand: var(--color-primary);
+  --border-accent: var(--color-accent-stone);
+
+  /* ---- Brand gradients ---- */
+  /* Used on icon chips, buttons, notice headers, feature icons */
+  --gradient-brand: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
+  /* Used on the immersive VR / hero-tint section */
+  --gradient-stone: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 50%, var(--color-primary-deep) 100%);
+  /* Used on the site footer */
+  --gradient-footer: linear-gradient(135deg, var(--color-primary-deep) 0%, var(--color-primary) 100%);
+  /* Used on the soft icon-circle wash */
+  --gradient-tint: linear-gradient(135deg, var(--color-primary-light) 0%, #DCE3EC 100%);
+  /* Image protection scrim (bottom-up) */
+  --scrim-bottom: linear-gradient(to top, rgba(0,0,0,0.8), transparent); /* @kind other */
+}
